@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHISPERS BY KAY | Luxury Handcrafted Perfumes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e8f5e8 50%, #e3f2fd 100%);
+        }
+        .perfume-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .perfume-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(0,0,0,0.1) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        .whatsapp-btn {
+            background: #25D366;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+        }
+        .handcrafted-badge {
+            background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-2xl font-serif text-purple-800 font-bold">WHISPERS BY KAY</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition-colors">Home</a>
+                    <a href="#collection" class="text-gray-700 hover:text-purple-600 transition-colors">Collection</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-600 transition-colors">About Kauthar</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition-colors">Contact</a>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20Whispers%20By%20Kay%20perfumes" 
+                       class="whatsapp-btn text-white px-4 py-2 rounded-lg flex items-center space-x-2">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Chat with Kauthar</span>
+                    </a>
+                    <button class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 gradient-bg hero-pattern">
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="handcrafted-badge text-white px-4 py-2 rounded-full text-sm font-semibold inline-block mb-4">
+                        <i class="fas fa-hand-sparkles mr-2"></i>Handcrafted with Love
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-serif font-bold text-gray-800 mb-6">
+                        Scents Crafted by Kauthar
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Each perfume is personally handcrafted by Kauthar, blending artistry with nature's finest essences to create scents that whisper to your soul.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#collection" class="bg-purple-600 text-white px-8 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold">
+                            Explore Scents
+                        </a>
+                        <a href="#contact" class="border border-purple-600 text-purple-600 px-8 py-3 rounded-lg hover:bg-purple-50 transition-colors font-semibold">
+                            Connect with Kauthar
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://placehold.co/600x800" alt="Artisan perfumer Kauthar carefully crafting perfume in a sunlit studio with glass bottles, essential oils, and natural ingredients arranged on a wooden workbench" class="rounded-lg shadow-2xl transform rotate-2">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg -z-10 transform -rotate-1"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-gray-800 mb-4">The Signature Collection</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                   
+                    Perfume scents <H3>Female scents include Barebloom, soft muse and velvet aura</H3>
+
+MALE SCENTS<H4>include golden veil and ember noir </H4>  
+
+Unisex scents<H5> shadow musk </H5>
+ 
+
+
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Scent 1 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\shadow musk.jpg"
+" alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">SHADOW MUSK</h3>
+                    <p class="text-gray-600 mb-4">A crisp spark of bergamot leads to a cool heart of lavender and gentle spice. The base unfolds into a modern, skin-hugging musk wrapped in a rich plush vanilla, and mellow woods—creating a quietly powerful trail that suits any mood, any time.
+
+✨ For anyone who moves in quiet strength.
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20SHADOW%20MUSK%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+
+                <!-- Scent 2 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\velvet aura.jpg" alt="Clear crystal perfume bottle with minimalist silver design, displayed among fresh citrus fruits, bergamot, and green tea leaves in natural morning light" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">VELVET AURA</h3>
+                    <p class="text-gray-600 mb-4">A sensual blend of almond and lavender wrapped in creamy vanilla and sandalwood. Smooth, enchanting, and calming — like a soft embrace that lingers.
+✨ For the soul that radiates quiet power.
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20VELVET%20AURA20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+                     <!-- Scent 1 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\a golden veil.jpg"
+" alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">GOLDEN VEIL</h3>
+                    <p class="text-gray-600 mb-4">
+Crisp bergamot leads into a heart of jasmine and lavender, layered over warm sandalwood and vanilla. The dry-down settles into an opulent Oud Madawi accord woven with sandalwood and a creamy touch of vanilla—smooth, refined warmth that lingers like a tailored suit.
+✨ For the man who leaves a lasting impression.
+
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20GOLDEN%20VEIL%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+                <!-- Scent 1 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\blush mirage.jpg"
+" alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">BLUSH MIRAGE</h3>
+                    <p class="text-gray-600 mb-4">
+ A dreamy dance of fruity sweetness and soft florals. A sparkling opening of bergamot and orange drifts into a heart of rose, jasmine, and juicy peach. Sandalwood and vanilla wrap the fragrance in a powdery warmth, leaving a trail that feels both playful and romantic.
+✨ For the woman who glows even in the shadows.
+
+
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20BLUSH%20MIRAGE%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+                      <!-- Scent 1 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\emberr noir.jpg"
+" alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">EMBER NOIR</h3>
+                    <p class="text-gray-600 mb-4">
+Dark, smoky, and magnetic. Spicy notes blend with tobacco and sandalwood, smoothed by vanilla. Bold and daring, it’s built for men who stand out.
+✨ For the man who commands the night.
+
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20EMBER%20NOIR%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+                   <!-- Scent 1 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\bare bloom.jpg"
+" alt="Elegant amber glass perfume bottle with gold floral details, sitting on a marble surface surrounded by night-blooming jasmine flowers and vanilla pods" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">BARE BLOOM</h3>
+                    <p class="text-gray-600 mb-4">
+A romantic floral bouquet where fresh bergamot meets soft rose and creamy ylang ylang. Balanced with vanilla and sandalwood, it leaves a warm, graceful trail.
+✨ For the woman who blooms in her own silence.
+
+
+.</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20BARE%20BLOOM%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+
+                <!-- Scent 3 -->
+                <div class="perfume-card bg-white rounded-xl p-6 shadow-lg">
+                    <div class="relative">
+                        <img src="c:\Users\HP\Downloads\soft muse.jpg" alt="Vintage-inspired glass perfume bottle with intricate rose etching, nestled among fresh damask roses and peony petals on velvet fabric" class="w-full h-64 object-cover rounded-lg mb-4">
+                        <div class="absolute top-2 right-2 handcrafted-badge text-white px-3 py-1 rounded-full text-xs">
+                            Handcrafted
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">SOFT MUSE</h3>
+                    <p class="text-gray-600 mb-4">Playful and gentle, Soft Muse opens with juicy peach, melting into a heart of florals, and settling into a soft vanilla base. Light, fruity, and quietly captivating.
+✨ For the muse who inspires with quiet charm..</p>
+                    <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20the%20SOFT%20MUSE%20perfume%20from%20Whispers%20By%20Kay." target="_blank" rel="noopener noreferrer" class="w-full bg-purple-600 text-white px-4 py-3 rounded-lg hover:bg-purple-700 transition-colors font-semibold text-center block">Inquire About This Scent</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://placehold.co/600x400" alt="Portrait of perfumer Kauthar smiling warmly, surrounded by her perfume-making tools and natural ingredients in her creative studio workspace" class="rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-serif font-bold text-gray-800 mb-6">Meet Kauthar, The Artisan</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Founded by perfumer Kay, our brand is built on a passion for creating scents that speak to the soul. Each perfume is meticulously crafted using the finest natural ingredients sourced from around the world.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        We believe that a fragrance should be personal, evoking memories and emotions that are uniquely yours. Our small-batch production ensures every bottle receives the attention to detail it deserves.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <div class="flex items-center mb-2">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-hand-sparkles text-purple-600"></i>
+                                </div>
+                                <span class="font-semibold">Handcrafted</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Each bottle carefully crafted with love</p>
+                        </div>
+                        <div>
+                            <div class="flex items-center mb-2">
+                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-leaf text-purple-600"></i>
+                                </div>
+                                <span class="font-semibold">Natural Ingredients</span>
+                            </div>
+                            <p class="text-sm text-gray-600">Sourced sustainably from ethical suppliers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-serif font-bold text-gray-800 mb-4">Get in Touch</h2>
+                <p class="text-xl text-gray-600">Have questions? We'd love to hear from you.</p>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="grid md:grid-cols-3 gap-8 mb-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-whatsapp text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">WhatsApp</h3>
+                        <a href="https://wa.me/254723211043?text=Hello%20Kauthar!%20I'm%20interested%20in%20Whispers%20By%20Kay%20perfumes" target="_blank" rel="noopener noreferrer" class="bg-green-500 text-white px-6 py-2 rounded-lg hover:bg-green-600 transition-colors">Chat Now</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-phone text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Call</h3>
+                        <a href="tel:+254723211043" class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition-colors">Call Kauthar</a>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-envelope text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Email</h3>
+                        <a href="mailto:whispersbykay@gmail.com" class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition-colors">Send Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-4">WHISPERS BY KAY</h3>
+                    <p class="text-gray-400">Crafting scents that tell your story.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#collection" class="text-gray-400 hover:text-white">Collection</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white">About Kauthar</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Customer Service</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Shipping & Returns</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Stay Connected</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-purple-600">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 text-sm">© 2024 Whispers By Kay. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let cart = [];
+        
+        function toggleCart() {
+            const cartElement = document.getElementById('cart');
+            const overlay = document.getElementById('overlay');
+            if (cartElement.classList.contains('translate-x-full')) {
+                cartElement.classList.remove('translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                cartElement.classList.add('translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+        
+        function addToCart(name, price) {
+            const existingItem = cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            updateCart();
+            showNotification(`${name} added to cart!`);
+        }
+        
+        function updateCart() {
+            const cartItems = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            
+            cartCount.textContent = cart.reduce((total, item) => total + item.quantity, 0);
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p class="text-gray-500 text-center py-8">Your cart is empty</p>';
+                cartTotal.textContent = '$0.00';
+                return;
+            }
+            
+            let total = 0;
+            cartItems.innerHTML = cart.map(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                return `
+                    <div class="flex justify-between items-center py-3 border-b">
+                        <div>
+                            <h4 class="font-semibold">${item.name}</h4>
+                            <p class="text-gray-600">$${item.price} × ${item.quantity}</p>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <span class="font-semibold">$${itemTotal.toFixed(2)}</span>
+                            <button onclick="removeFromCart('${item.name}')" class="text-red-500 hover:text-red-700">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            cartTotal.textContent = `$${total.toFixed(2)}`;
+        }
+        
+        function removeFromCart(name) {
+            cart = cart.filter(item => item.name !== name);
+            updateCart();
+        }
+        
+        function checkout() {
+            if (cart.length === 0) {
+                showNotification('Your cart is empty!');
+                return;
+            }
+            
+            // In a real implementation, this would redirect to a payment gateway
+            alert('Thank you for your order! This would normally redirect to a secure payment processor.');
+            cart = [];
+            updateCart();
+            toggleCart();
+        }
+        
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-20 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform transition-transform duration-300 translate-x-0';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+                setTimeout(() => notification.remove(), 300);
+            }, 2000);
+        }
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
